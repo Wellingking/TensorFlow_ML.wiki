@@ -17,7 +17,7 @@ You've seen this section of code from previous lessons. Here we're importing the
 from tensorflow.examples.tutorials.mnist import input_data
 mnist = input_data.read_data_sets(".", one_hot=True, reshape=False)
 
-import tensorflow as tf
+`import tensorflow as tf`
 
 # Parameters
 learning_rate = 0.00001
@@ -118,11 +118,11 @@ optimizer = tf.train.GradientDescentOptimizer(learning_rate=learning_rate)\
     .minimize(cost)
 
 # Accuracy
-`correct_pred = tf.equal(tf.argmax(logits, 1), tf.argmax(y, 1))
-accuracy = tf.reduce_mean(tf.cast(correct_pred, tf.float32))`
+`correct_pred = tf.equal(tf.argmax(logits, 1), tf.argmax(y, 1))`
+`accuracy = tf.reduce_mean(tf.cast(correct_pred, tf.float32))`
 
 # Initializing the variables
-init = tf. global_variables_initializer()
+`init = tf. global_variables_initializer()`
 
 # Launch the graph
 with tf.Session() as sess:

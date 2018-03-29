@@ -83,7 +83,7 @@ Model
 Image from Explore The Design Space video
 
 In the code below, we're creating 3 layers alternating between convolutions and max pooling followed by a fully connected and output layer. The transformation of each layer to new dimensions are shown in the comments. For example, the first layer shapes the images from 28x28x1 to 28x28x32 in the convolution step. Then next step applies max pooling, turning each sample into 14x14x32. All the layers are applied from conv1 to output, producing 10 class predictions.
-
+```
 def conv_net(x, weights, biases, dropout):
     # Layer 1 - 28*28*1 to 14*14*32
     conv1 = conv2d(x, weights['wc1'], biases['bc1'])
@@ -102,6 +102,7 @@ def conv_net(x, weights, biases, dropout):
     # Output Layer - class prediction - 1024 to 10
     out = tf.add(tf.matmul(fc1, weights['out']), biases['out'])
     return out
+```
 Session
 Now let's run it!
 ```python

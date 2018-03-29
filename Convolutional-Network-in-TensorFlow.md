@@ -104,7 +104,7 @@ def conv_net(x, weights, biases, dropout):
     return out
 Session
 Now let's run it!
-
+```python
 # tf Graph input
 x = tf.placeholder(tf.float32, [None, 28, 28, 1])
 y = tf.placeholder(tf.float32, [None, n_classes])
@@ -161,4 +161,5 @@ with tf.Session() as sess:
         y: mnist.test.labels[:test_valid_size],
         keep_prob: 1.})
     print('Testing Accuracy: {}'.format(test_acc))
+```
 That's it! That is a CNN in TensorFlow. Now that you've seen a CNN in TensorFlow, let's see if you can apply it on your own!
